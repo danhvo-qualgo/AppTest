@@ -1,0 +1,54 @@
+# ============================================================
+# Gradle build outputs
+# ============================================================
+build/
+**/build/
+.gradle/
+**/.gradle/
+
+# Gradle wrapper jar (checked-in intentionally only if needed)
+gradle/wrapper/gradle-wrapper.jar
+
+# ============================================================
+# Android / IDE generated
+# ============================================================
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ============================================================
+# KSP / KAPT generated sources
+# ============================================================
+**/generated/
+**/kspCaches/
+
+# ============================================================
+# Room schema exports (generated)
+# ============================================================
+**/schemas/
+
+# ============================================================
+# Signing / secret config files
+# ============================================================
+config/signing/
+config/environment/
+keystore/
+*.jks
+*.keystore
+
+# ============================================================
+# Proguard mapping (generated on release build)
+# ============================================================
+**/mapping.txt
+**/seeds.txt
+**/usage.txt
+
+# ============================================================
+# Test results & reports
+# ============================================================
+**/test-results/
+**/reports/
